@@ -1,0 +1,51 @@
+/*
+font-family: "Montserrat", sans-serif;
+font-family: "Fraunces", serif;
+*/
+
+body {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    background-color: hsl(30, 38%, 92%);
+    /*border:1px solid red ;*/
+    height: 100vh;
+    margin: 0;
+    display: flex;/*Flexbox alinear*/
+    justify-content: center;/*Alineamiento horizontal*/
+    align-items: center;/*Alineamiento vertical*/
+}
+
+main {
+    /*border:1px solid red;*/
+    width: 650px;
+    display: flex;
+    min-height: 400px;
+}
+.photo {
+    width:350px;
+    background-image: url(images/image-product-desktop.jpg);
+    background-size: cover;
+}
+.content {
+    width:300px;
+    padding: 28px;/*14px x 2=28px*/
+    display: felx;
+    flex-direction: column;
+    gap: 21px;/*14px + 7px = 21px*/
+    background-color: white;
+}
+/* TODO: Terminar con los estilos de las etiquetas h2 y p aplicando colores, fuentes y tamños de letra */
+.content h2 {
+    /*border: 1px solid red;*/
+    margin:0;
+}
+.content h1 {
+    /*border: 1px solid green;*/
+    margin:0;/*resetea el margen por defecto del h1*/
+    color: hsl(158, 42%, 18%);
+    font-family: "Fraunces", serif;
+    font-weight: 700;
+}
+.content p {
+    margin:0;
+}
